@@ -1,8 +1,19 @@
 
 const session = require('express-session');
+const MySQLStore = require('express-mysql-session')(session);
 const express = require('express');
 const db = require('./db');
-
+const sessionStore = new MySQLStore({
+    host: process.env.DB_HOST,
+    port: Number(process.env.DB_PORT),
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
+    ssl: process.env.DB_SSL === 'true' ? {} : undefined,
+    waitForConnections: true,
+    connectionLimit: 1,
+    queueLimit: 0
+});
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -15,6 +26,7 @@ app.use(session({
     secret: process.env.SESSION_SECRET,
     resave: false,
     saveUninitialized: false,
+    store: sessionStore,
     cookie: {
         httpOnly: true,
         secure: process.env.NODE_ENV === 'production',
