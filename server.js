@@ -1,19 +1,25 @@
 
 const session = require('express-session');
+const mysqlPromise = require('mysql2/promise');
 const MySQLStore = require('express-mysql-session')(session);
 const express = require('express');
 const db = require('./db');
-const sessionStore = new MySQLStore({
+const sessionDbPool = mysqlPromise.createPool({
     host: process.env.DB_HOST,
     port: Number(process.env.DB_PORT),
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
-    ssl: process.env.DB_SSL === 'true' ? {} : undefined,
+    ssl: process.env.DB_SSL === 'true'
+    ? { minVersion: 'TLSv1.2' }
+    : undefined,
     waitForConnections: true,
     connectionLimit: 1,
     queueLimit: 0
 });
+
+const sessionStore = new MySQLStore({}, sessionDbPool);
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
