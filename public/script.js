@@ -71,7 +71,7 @@ if (loginForm) {
         event.preventDefault();
 
         const email = document.getElementById('loginEmail').value.trim();
-        const password = document.getElementById('loginPassword').value;
+        const password = document.getElementById('password').value;
         const role = document.getElementById('loginRole').value;
         const message = document.getElementById('loginMessage');
 
