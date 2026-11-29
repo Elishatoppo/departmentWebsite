@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            college website
+        </title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            text-align:center;
+            width:100%; 
+            margin:0;
+            justify-content: center; 
+            align-items: center;
+            
+        }
+         .outr_logo{
+            /* padding-top:20px; */
+            height:66px;
+            width:70px;
+            border-radius: 52%;
+        }
+       
+        
+#nav_bar {
+    background-color: #102A43;
+    min-height: 85px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 25px;
+    padding: 10px 25px;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#logo h1 {
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+}
+
+.outr_logo {
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+}
+
+#nav_bar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#nav_bar a:hover {
+    color: #FBBF24;
+}
+   
+.login {
+    background-color: #2563EB;
+    color: white !important;
+    padding: 13px 25px !important;
+    font-size: 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login:hover {
+    background-color: #1D4ED8;
+}
+    .signup {
+      background-color: #2563eb;
+      color: rgb(239, 228, 228);
+      padding: 0px 0px;
+      font-size: 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    } 
+.content {
+    position: relative;
+    height: 550px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    font-family: Arial, sans-serif;
+}
+
+/* Dark overlay */
+.content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 25, 47, 0.58);
+    z-index: 0;
+}
+
+/* Main heading */
+#dept {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    font-size: clamp(28px, 4vw, 48px);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 20px;
+    line-height: 1.3;
+}
+/* Description */
+#details {
+    position: relative;
+    z-index: 1;
+    color: #F1F5F9 !important;
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 850px;
+    padding: 10px 20px;
+}
+     #last{
+        height:300px;
+        background-color: rgb(219, 221, 202);
+     }
+     #last h2{
+            padding-top:20px;
+     }
+    #contact{
+        background-color:rgb(240, 239, 228);
+        
+    }
+  .notice-bar {
+    background: #1D4ED8;
+    color: white;
+    overflow: hidden;
+    padding: 12px 0;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+.notice-content {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scroll-notice 20s linear infinite;
+}
+
+.notice-content:hover {
+  animation-play-state: paused;
+}
+
+.notice-content a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@keyframes scroll-notice {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+     /* Homepage Notices Section */
+.home-notices {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #ebebd6;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.home-notices h2 {
+    color: #1e3a8a;
+    font-size: 28px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 12px;
+}
+
+.home-notices > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.home-notice-card {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+}
+
+.home-notice-card h3 {
+    color: #1d4ed8;
+    margin-top: 0;
+}
+
+.home-notice-card p {
+    color: #334155;
+    line-height: 1.7;
+}
+
+.home-notice-card small {
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .home-notices {
+        padding: 20px;
+    }
+
+    .home-notices h2 {
+        font-size: 22px;
+    }
+}
+
+/* Homepage Department Achievements */
+
+.home-achievements {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #e9eae0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.home-achievements h2 {
+    color: #1e3a8a;
+    font-size: 28px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 12px;
+}
+
+.home-achievements > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.home-achievement-card {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    border-left: 5px solid #16a34a;
+    border-radius: 8px;
+}
+
+.home-achievement-card h3 {
+    color: #166534;
+    margin-top: 0;
+}
+
+.home-achievement-card p {
+    color: #334155;
+    line-height: 1.7;
+}
+
+.home-achievement-card small {
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .home-achievements {
+        padding: 20px;
+    }
+
+    .home-achievements h2 {
+        font-size: 22px;
+    }
+}
+
+ /* FACULTY SECTION */
+.faculty-section {
+    padding: 70px 10%;
+    background-color: #eaf1f8;
+    text-align: center;
+}
+
+.faculty-section h2 {
+    font-size: 30px;
+    color: #102b4e;
+    margin-bottom: 12px;
+}
+
+.faculty-intro {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Faculty Cards */
+.faculty-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.faculty-card {
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.faculty-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Faculty Images */
+.faculty-image {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #f5c542;
+}
+
+.faculty-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.faculty-card h3 {
+    color: #102b4e;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.faculty-card p {
+    color: #666;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .faculty-container {
+        grid-template-columns: 1fr;
+    }
+}
+ 
+/* Automatic Background Slideshow */
+.content {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out;
+    min-height: 400px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Common section styling */
+.home-notices,
+.home-achievements {
+    background: #F1F5F9;
+    border-radius: 14px;
+    padding: 35px;
+    margin: 45px auto;
+    box-shadow: 0 5px 18px rgba(16, 42, 67, 0.08);
+}
+
+/* Section headings */
+.home-notices h2,
+.home-achievements h2 {
+    color: #102A43;
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    border-bottom: 3px solid #FBBF24;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+}
+
+/* Section descriptions */
+.home-notices > p,
+.home-achievements > p {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Notice cards */
+.home-notice-card {
+    background: #FFFFFF;
+    border-left: 5px solid #2563EB;
+    border-radius: 9px;
+    padding: 22px;
+    margin: 18px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+.homeNoticesList h3{
+    color:blue;
+}
+.home-notice-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Achievement cards */
+.home-achievement-card {
+    background: #FFFFFF;
+    border-left: 5px solid #FBBF24;
+    border-radius: 9px;
+    padding: 22px;
+    margin: 18px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.home-achievement-card:hover {
+    transform: translateY(-4px);
+}
+
+/* About section */
+#last {
+    background: #FFFFFF;
+    color: #334155;
+    line-height: 1.8;
+}
+
+#last h2,
+#contact h2 {
+    color: #102A43;
+}
+
+/* Contact section */
+#contact {
+    background: #F1F5F9;
+    color: #334155;
+    line-height: 1.8;
+}
+
+#contact h4,
+#contact h3 {
+    color: #102A43;
+}
+
+/* Faculty section */
+.faculty-section {
+    background: #F1F5F9;
+}
+
+.faculty-card {
+    border-bottom: 4px solid #2563EB;
+}
+
+
+/* Footer Styling */
+.main-footer {
+    background-color: #102A43;
+    color: #FFFFFF;
+    padding: 45px 8% 15px;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 35px;
+    align-items: flex-start;
+}
+
+.footer-container > div {
+    flex: 1;
+    min-width: 220px;
+    text-align: left;
+}
+
+/* .main-footer h2 {
+    color: #FACC15;
+    font-size: 25px;
+    margin-bottom: 15px;
+} */
+
+.main-footer h3 {
+    color: #FACC15;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.main-footer p {
+    color: #CBD5E1;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.footer-links a {
+    display: block;
+    color: #CBD5E1;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #FACC15;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #475569;
+    margin-top: 35px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+}
+.footer-about h2 {
+    /* display: block; */
+    color: #FACC15;
+    border: none;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.footer-about p {
+    text-align: left;
+}
+
+.footer-links a {
+    text-align: left;
+}
+
+.footer-contact p {
+    text-align: left;
+}
+
+       
+/* Make OUTR BBSR footer heading visible */
+.main-footer .footer-container .footer-about h2 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #FACC15 !important;
+    font-size: 25px !important;
+    font-weight: bold !important;
+    line-height: 1.4 !important;
+    border: none !important;
+    text-align: left !important;
+    margin: 0 0 15px 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+}
+ 
+    </style>
+
+    </head>
+    <body>
+         <div id="nav_bar">
+
+            <div id="logo">
+    <img src="outr_logo3.jpg" alt="clg_logo" class="outr_logo">
+        <h1>OUTR BBSR </h1></div>
+           <a href="#nav_bar">Home</a>
+            <a href="#notices">Notices </a>
+           <a href="#achievements">Achievements</a>
+           <a href="#mainfooter">About</a>
+           <a href="#mainfooter">Contact</a>
+         
+<div class="logsign">
+<a class="login" href="login.html">Log in</a>  
+      
+
+</DIV>
+</div>
+        <div class="notice-bar">
+
+  <div class="notice-content">
+    📢 NOTICE: Welcome to our website!
+    Please check the latest updates and announcements.
+    &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+    📢 NOTICE: Welcome to our website!
+    Please check the latest updates and announcements.
+  </div>
+</div>
+<section class="content" id="body">
+    <p id="dept">
+     <b>   DEPARTMENT OF MASTER IN COMPUTER APPLICATION </b>
+</p> <br>  
+    <p id="details">Innovate,create,and impact the future of technology with us.We provide a strong foundation in core computer science<br>
+    principles to build robust and intelligent systems that transform the world.</p>
+</section>
+
+        <!-- Faculty Section -->
+<section class="faculty-section" id="faculty">
+
+    <h2>Our Faculty</h2>
+    <p class="faculty-intro">
+        Meet the experienced faculty members of the
+        Department of MCA at OUTR.
+    </p>
+
+    <div class="faculty-container">
+
+        <div class="faculty-card">
+            <div class="">
+                <!-- <img src="" alt="Faculty Me"> -->
+            </div>
+            <h3>Faculty 1</h3>
+            <p>Head of the Department</p>
+        </div>
+
+        <div class="faculty-card">
+            <div class="">
+                <!-- <img src="" alt="Faculty Member"> -->
+            </div>
+            <h3>Faculty 2</h3>
+            <p>Assistant Professor</p>
+        </div>
+
+        <div class="faculty-card">
+            <div class="">
+                <!-- <img src="wdt.png" alt="Faculty Member"> -->
+            </div>
+         <h3>Faculty 3   </h3>
+            <p>Assistant Professor</p>
+        </div>
+
+    </div>
+
+</section>
+       
+<!-- Department Notices -->
+
+<section class="home-notices" id="notices">
+    <h2>Latest Department Notices</h2>
+    <p>Stay updated with the latest announcements from our department.</p>
+
+    <div id="homeNoticesList">
+       <h3>college announcement</h3> 
+       <p>all student are informed all the department will conduct a technical event next week</p>
+    </div>
+</section>
+
+<!-- Department Achievements -->
+
+<section class="home-achievements" id="achievements">
+
+    <h2>Department Achievements</h2>
+
+    <p>Celebrating the success and accomplishments of our department.</p>
+
+    <div id="homeAchievementsList">
+    </div>
+
+</section>
+ 
+
+<!-- Website Footer -->
+<footer class="main-footer" id="mainfooter">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>OUTR BBSR</h2>
+            <p>
+                Department of Master of Computer Applications
+            </p>
+            <p>
+                Empowering students through technology,
+                innovation and excellence.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#nav_bar">Home</a>
+            <a href="#last">About Us</a>
+            <a href="#faculty">Our Faculty</a>
+            <a href="#notices">Notices</a>
+            <a href="#achievements">Achievements</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Information</h3>
+            <p>Odisha University of Technology and Research</p>
+            <p>Email: outr@gmail.com</p>
+            <p>Phone: 28765890918</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 OUTR BBSR | Department of MCA.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script>
+   
+// Automatic Background Image Slideshow
+
+const backgroundImages = [
+    'images4.jpeg',
+    'images5.jpeg',
+    'images6.jpeg',
+    'OUTR-Bhubaneswar.webp'
+];
+
+const content = document.querySelector('.content');
+
+if (content) {
+    let currentImage = Math.floor(Math.random() * backgroundImages.length);
+
+    function changeBackground() {
+        content.style.backgroundImage =
+            `url("${backgroundImages[currentImage]}")`;
+
+        currentImage = (currentImage + 1) % backgroundImages.length;
+    }
+
+    changeBackground();
+
+    setInterval(changeBackground, 4000);
+}
+
+        </script>
+        <script src="script.js"></script>
+    </body>
+</html>

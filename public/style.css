@@ -1,0 +1,244 @@
+
+/* General page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dceeff, #eef2ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bigcontainer{
+    background: linear-gradient(135deg, #dceeff, #eef2ff);
+}
+/* Signup box */
+.auth-container {
+    padding-top:80px;
+    width: 350px;
+    background: white;
+    padding-top: 30px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.auth-container h1 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.auth-container p {
+    color: #555;
+}
+
+/* Form */
+#signupForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top:50px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+}
+
+/* Button */
+button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Links */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Messages */
+#message {
+    font-weight: bold; 
+}
+
+/* Login and signup form messages */
+#loginMessage,
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Login and signup dropdown */
+select {
+    width: 100%;
+    background-color: white;
+    color: #333;
+}
+
+/* Input and dropdown spacing */
+.auth-container input,
+.auth-container select,
+.auth-container button {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Dashboard layout */
+.dashboard {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Header */
+.dashboard-header {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+}
+
+/* Welcome section */
+.welcome {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Dashboard sections */
+.dashboard-section {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.dashboard-section h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+/* Notice and exam cards */
+.notice-card,
+.exam-card {
+    padding: 15px;
+    margin-top: 15px;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+}
+
+.notice-card h3,
+.exam-card h3 {
+    margin-top: 0;
+    color: #1e40af;
+}
+
+/* Logout button */
+#logoutBtn {
+    background: #ef4444;
+}
+
+#logoutBtn:hover {
+    background: #dc2626;
+}
+
+/* Admin Dashboard Forms */
+
+#noticeForm,
+#examForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#noticeForm input,
+#noticeForm textarea,
+#examForm input,
+#examForm textarea {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#noticeForm textarea,
+#examForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#noticeForm button,
+#examForm button {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#noticeForm button:hover,
+#examForm button:hover {
+    background: #1d4ed8;
+}
+
+.student-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+}
+
+.student-card h3 {
+    color: #1e40af;
+    margin-top: 0;
+}
+
+#noticeMessageStatus,
+#examMessage {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}

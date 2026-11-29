@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <header class="dashboard-header">
+        <h1>Department Admin Panel</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <div class="welcome">
+        <h2 id="adminWelcome">Welcome, Admin!</h2>
+        <p>Manage students, department notices, and examination schedules.</p>
+    </div>
+
+    <!-- Student List -->
+    <section class="dashboard-section">
+        <h2>Registered Students</h2>
+        <div id="studentsList">Loading students...</div>
+    </section>
+
+    <!-- Post Notice -->
+    <section class="dashboard-section">
+        <h2>Post Department Notice</h2>
+
+        <form id="noticeForm">
+            <input type="text" id="noticeTitle" placeholder="Notice Title" required>
+
+            <textarea id="noticeMessage" placeholder="Notice Message" required></textarea>
+
+            <button type="submit">Post Notice</button>
+            <p id="noticeMessageStatus"></p>
+        </form>
+    </section>
+
+<!-- Manage Department Notices -->
+<section class="dashboard-section">
+    <h2>Manage Department Notices</h2>
+    <div id="adminNoticesList">
+        Loading notices...
+    </div>
+</section>
+
+    <!-- Add Examination -->
+    <section class="dashboard-section">
+        <h2>Add Examination Schedule</h2>
+
+        <form id="examForm">
+            <input type="text" id="examSubject" placeholder="Subject Name" required>
+
+            <input type="date" id="examDate" required>
+
+            <input type="time" id="examTime">
+
+            <input type="text" id="examRoom" placeholder="Exam Room">
+
+            <textarea id="examDetails" placeholder="Additional Details"></textarea>
+
+            <button type="submit">Add Examination</button>
+            <p id="examMessage"></p>
+        </form>
+    </section>
+
+<!-- Add Department Achievement -->
+<section class="dashboard-section">
+    <h2>Post Department Achievement</h2>
+
+    <form id="achievementForm">
+
+        <input
+            type="text"
+            id="achievementTitle"
+            placeholder="Achievement Title"
+            required
+        >
+
+        <textarea
+            id="achievementDescription"
+            placeholder="Describe the achievement..."
+            required
+        ></textarea>
+
+        <label for="achievementDate">Achievement Date:</label>
+
+        <input
+            type="date"
+            id="achievementDate"
+        >
+
+        <button type="submit">Post Achievement</button>
+
+        <p id="achievementMessage"></p>
+
+    </form>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

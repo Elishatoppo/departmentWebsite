@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - Department Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <h1>Create Account</h1>
+    <p>Department Portal Registration</p>
+
+    <form id="signupForm">
+
+        <input type="text" id="name"
+               placeholder="Full Name" required>
+
+        <input type="email" id="email"
+               placeholder="Email Address" required>
+
+        <input type="text" id="roll_no"
+               placeholder="Roll Number (Student only)">
+
+        <input type="password" id="password"
+               placeholder="Password" required>
+
+        <select id="role" required>
+            <option value="">Register as</option>
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <p>Already have an account?
+        <a href="login.html">Login here</a>
+    </p>
+
+    <a href="index.html">Back to Home</a>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

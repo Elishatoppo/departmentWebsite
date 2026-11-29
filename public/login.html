@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Department Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <h1>Login</h1>
+    <p>Welcome to the Department Portal</p>
+
+    <form id="loginForm">
+
+        <input type="email" id="loginEmail"
+               placeholder="Email Address" required><br><br>
+
+        <input type="password" id="loginPassword"
+               placeholder="Password" required> <br> <br>
+
+        <select id="loginRole" required>
+            <option value="">Login as</option>
+            <option value="student">Student Login</option>
+            <option value="admin">Admin Login</option>
+        </select> <br> <br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="loginMessage"></p>
+
+    <p>Don't have an account?
+        <a href="signup.html">Sign up</a>
+    </p>
+
+    <a href="index.html">Back to Home</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
