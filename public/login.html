@@ -5,6 +5,7 @@
     <title>Login - Department Portal</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <div class="auth-container">
@@ -16,10 +17,11 @@
 
         <input type="email" id="loginEmail"
                placeholder="Email Address" required><br><br>
-
-        <input type="password" id="loginPassword"
-               placeholder="Password" required> <br> <br>
-
+        <div class="password-box">
+    <input type="password" id="password"
+           placeholder="Enter password" required>
+    <button type="button" id="togglePassword">👁</button>
+</div> <br> <br>
         <select id="loginRole" required>
             <option value="">Login as</option>
             <option value="student">Student Login</option>
@@ -39,7 +41,39 @@
     <a href="index.html">Back to Home</a>
 
 </div>
+  <script>
+const passwordInput = document.getElementById('password');
+const togglePassword = document.getElementById('togglePassword');
 
+const eyeIcon = `
+<svg width="25" height="25" viewBox="0 0 24 24"
+     fill="none" stroke="currentColor" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/>
+    <circle cx="12" cy="12" r="3"/>
+</svg>`;
+
+const eyeOffIcon = `
+<svg width="25" height="25" viewBox="0 0 24 24"
+     fill="none" stroke="currentColor" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/>
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M3 3l18 18"/>
+</svg>`;
+
+togglePassword.innerHTML = eyeIcon;
+
+togglePassword.addEventListener('click', function () {
+    if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        this.innerHTML = eyeOffIcon;
+    } else {
+        passwordInput.type = 'password';
+        this.innerHTML = eyeIcon;
+    }
+});
+</script>
 <script src="script.js"></script>
 
 </body>

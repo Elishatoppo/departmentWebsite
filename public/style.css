@@ -242,3 +242,33 @@ select {
 html {
     scroll-behavior: smooth;
 }
+
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 80px;
+    border-radius: 15px;
+}
+
+.password-box button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 70px;
+    border: none;
+    border-left: 1px solid #ccc;
+    border-radius: 0 15px 15px 0;
+    background: #e9e6e6;
+    color: #854747;
+    font-size: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
